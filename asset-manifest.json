@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/gps-tracker-app/static/css/main.19da6210.css",
+    "main.js": "/gps-tracker-app/static/js/main.fb5b76f8.js",
+    "static/js/453.8f325cb3.chunk.js": "/gps-tracker-app/static/js/453.8f325cb3.chunk.js",
+    "index.html": "/gps-tracker-app/index.html",
+    "main.19da6210.css.map": "/gps-tracker-app/static/css/main.19da6210.css.map",
+    "main.fb5b76f8.js.map": "/gps-tracker-app/static/js/main.fb5b76f8.js.map",
+    "453.8f325cb3.chunk.js.map": "/gps-tracker-app/static/js/453.8f325cb3.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.19da6210.css",
+    "static/js/main.fb5b76f8.js"
+  ]
+}
